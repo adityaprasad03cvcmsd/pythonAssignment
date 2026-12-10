@@ -1,0 +1,7 @@
+[project]
+name = "pythonassignment"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "pypdf>=7.3.1",
+]
