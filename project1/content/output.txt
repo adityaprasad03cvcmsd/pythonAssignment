@@ -1,0 +1,8 @@
+--- Page 1 ---
+Sample PDF - Page 1
+This file was created to test pdf_to_text.py.
+Python can read PDF files with pypdf.
+
+--- Page 2 ---
+Sample PDF - Page 2
+The extracted text is written to content/output.txt.
