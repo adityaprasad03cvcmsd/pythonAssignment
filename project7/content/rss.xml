@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+<channel>
+  <title>Python Docs Reading List</title>
+  <link>https://docs.python.org/3/</link>
+  <description>Pages about the modules used in this project</description>
+  <item>
+    <title>Running tasks in parallel</title>
+    <link>https://docs.python.org/3/library/concurrent.futures.html</link>
+    <description>Thread pools</description>
+  </item>
+  <item>
+    <title>Reading XML</title>
+    <link>https://docs.python.org/3/library/xml.etree.elementtree.html</link>
+    <description>The ElementTree XML API</description>
+  </item>
+  <item>
+    <title>Working with paths</title>
+    <link>https://docs.python.org/3/library/pathlib.html</link>
+    <description>Object-oriented file paths</description>
+  </item>
+  <item>
+    <title>Logging</title>
+    <link>https://docs.python.org/3/library/logging.html</link>
+    <description>The logging module</description>
+  </item>
+  <item>
+    <title>Example page</title>
+    <link>https://example.com/</link>
+    <description>A very small web page</description>
+  </item>
+</channel>
+</rss>
